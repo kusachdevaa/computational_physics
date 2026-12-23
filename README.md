@@ -25,6 +25,17 @@ and numerical convergence analysis.
 
 [View Project](./02-double-well-tunneling)
 
+### 3. Monte Carlo Methods in Statistical and Quantum Physics
+
+Implementation of Markov chain Monte Carlo and the
+Metropolis algorithm to investigate magnetic phase
+transitions and finite-temperature quantum harmonic
+oscillators. Includes autocorrelation analysis,
+blocking-based uncertainty estimation, and
+analytical validation.
+
+[View Project](./03-monte-carlo-statistical-physics)
+
 ## Technical Skills
 
 - Python, NumPy, and Matplotlib
