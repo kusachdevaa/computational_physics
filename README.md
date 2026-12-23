@@ -1,0 +1,26 @@
+# Computational Physics
+
+**Kush Sachdeva | University of California, San Diego**
+
+A collection of scientific computing projects exploring
+quantum mechanics, path integrals, stochastic methods,
+and numerical simulations using Python.
+
+## Projects
+
+### 1. Quantum Harmonic Oscillator
+
+Numerical simulation of quantum wavefunction evolution
+using real-time path integral propagators, with analytical
+validation and energy conservation analysis.
+
+[View Project](./01-harmonic-oscillator)
+
+## Technical Skills
+
+- Python, NumPy, and Matplotlib
+- Numerical integration and finite differences
+- Complex-valued matrix operations
+- Quantum mechanical simulations
+- Scientific visualization
+- Numerical error analysis and validation
