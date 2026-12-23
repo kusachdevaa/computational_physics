@@ -16,6 +16,15 @@ validation and energy conservation analysis.
 
 [View Project](./01-harmonic-oscillator)
 
+### 2. Quantum Tunneling in a Double-Well Potential
+
+Numerical investigation of quantum tunneling using
+real-time path integral propagation, finite-difference
+Hamiltonians, sparse eigensolvers, harmonic approximations,
+and numerical convergence analysis.
+
+[View Project](./02-double-well-tunneling)
+
 ## Technical Skills
 
 - Python, NumPy, and Matplotlib
