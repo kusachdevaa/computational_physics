@@ -128,6 +128,3 @@ example_results/                Precomputed outputs from the cleaned code
 - Analytical benchmarking and numerical error analysis
 - Scientific visualization and animation with Matplotlib
 
-## Academic context
-
-This project was developed for UC San Diego's PHYS 142/242 course. The public-facing version was organized and documented with AI-assisted refactoring and independently executed numerical checks. Course materials and personal student identifiers are excluded. The code is intended as a portfolio demonstration of numerical quantum dynamics, not clinical dose calculation software.
